@@ -477,11 +477,12 @@ body {
 }
 
 .links-mini-project a{
+    background-color: var(--dMode-background-color);
     text-decoration: none;
-    border: solid #2f5d50 2px;
+    border: solid var(--dMode-border-color) 2px;
     border-radius: 20px;
     padding: 20px 70px;
-    color: #1f2937;
+    color: var(--dMode-color);
     font-weight: bold;
     justify-items: center;
     text-align: center;
@@ -492,7 +493,7 @@ body {
 :root {
     --dMode-border-color: #2f5d50;
     --dMode-color : #1f2937;
-    --dMode-background-color: white;
+    --dMode-background-color: rgb(252, 251, 251);
 }
 
 .dMode {
@@ -502,9 +503,9 @@ body {
 }
 
 body.dark-mode {
-    --dMode-border-color: #1f2937;
-    --dMode-color : #e5e7eb;
-    --dMode-background-color: #2f5d50;
+    --dMode-border-color: #dac098;
+    --dMode-color : #f0e6d5;
+    --dMode-background-color: #1f2937;
 }
 
 .dMode-button {
