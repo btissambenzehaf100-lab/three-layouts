@@ -486,3 +486,24 @@ body {
     justify-items: center;
     text-align: center;
 }
+
+/*dark mode mini project*/
+
+:root {
+    --mini-border-color: #2f5d50;
+    --mini-color : #1f2937;
+    --mini-background-color: white;
+}
+
+.mini {
+    border-color: var(--mini-border-color);
+    color: var(--mini-color);
+    background-color: var(--mini-background-color);
+}
+
+body.dark-mode {
+    --mini-border-color: #1f2937;
+    --mini-color : #e5e7eb;
+    --mini-background-color: #2f5d50;
+}
+
