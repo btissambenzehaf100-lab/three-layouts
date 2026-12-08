@@ -12,6 +12,8 @@ themeButton.addEventListener('click', () => {
 
     document.body.classList.toggle('dark-mode');
 
+    updateButtonState();
+
     if (document.body.classList.contains('dark-mode')) {
 
         localStorage.setItem('theme', 'dark-mode');
@@ -23,3 +25,18 @@ themeButton.addEventListener('click', () => {
 
 });
 
+function updateButtonState() {
+
+    if (document.body.classList.contains('dark-mode')) {
+
+        themeButton.textContent = 'Light mode';
+    } 
+    
+    else {
+
+        themeButton.textContent = 'Dark mode';
+
+    }
+    
+}
+updateButtonState();
