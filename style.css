@@ -490,20 +490,40 @@ body {
 /*dark mode mini project*/
 
 :root {
-    --mini-border-color: #2f5d50;
-    --mini-color : #1f2937;
-    --mini-background-color: white;
+    --dMode-border-color: #2f5d50;
+    --dMode-color : #1f2937;
+    --dMode-background-color: white;
 }
 
-.mini {
-    border-color: var(--mini-border-color);
-    color: var(--mini-color);
-    background-color: var(--mini-background-color);
+.dMode {
+    border-color: var(--dMode-border-color);
+    color: var(--dMode-color);
+    background-color: var(--dMode-background-color);
 }
 
 body.dark-mode {
-    --mini-border-color: #1f2937;
-    --mini-color : #e5e7eb;
-    --mini-background-color: #2f5d50;
+    --dMode-border-color: #1f2937;
+    --dMode-color : #e5e7eb;
+    --dMode-background-color: #2f5d50;
 }
 
+.dMode-button {
+    background-color: var(--dMode-background-color);
+    color: var(--dMode-color);
+    border: solid 2px var(--dMode-border-color);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+:focus-visible {
+    outline: 2px solid var(--dMode-border-color);
+    outline-offset: 2px;
+}
+
+.dMode-bar{
+    display: flex;
+    justify-content: flex-end;
+}
